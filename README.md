@@ -2,6 +2,7 @@
 
 **Proyecto final de la Tecnicatura Universitaria en Programación: gestión de productos, stock, clientes, empleados, ventas y consultas con Java Swing y SQL Server.**
 
+![Tecnología · Java + SQL Server](https://img.shields.io/badge/Tecnolog%C3%ADa-Java%20%2B%20SQL%20Server-34465A?style=flat-square)
 [![Repositorio](https://img.shields.io/badge/GitHub-GermanBartoli-181717?logo=github)](https://github.com/GermanBartoli/Final-Project-TUP-UTN)
 
 [Empezar](#primeros-pasos) · [Mapa del repositorio](#mapa-del-repositorio) · [Autoría](#autoría-de-esta-documentación)
